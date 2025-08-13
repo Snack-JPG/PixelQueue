@@ -1,0 +1,23 @@
+{
+  "name": "pixelqueue-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for queued AI image generation",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:server": "pnpm -F mcp-server dev",
+    "dev:worker": "pnpm -F worker dev",
+    "build": "pnpm -w -r build",
+    "start": "pnpm -F mcp-server start"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1"
+  }
+}

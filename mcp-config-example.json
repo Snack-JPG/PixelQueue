@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "pixelqueue": {
+      "command": "node",
+      "args": ["/Users/austin/Desktop/Pixelqueue/packages/mcp-server/dist/index.js"],
+      "env": {
+        "REDIS_URL": "redis://127.0.0.1:6379",
+        "OPENAI_API_KEY": "your-openai-api-key-here",
+        "DAILY_BUDGET_USD": "10.00",
+        "S3_BUCKET": "pixelqueue-assets",
+        "S3_ENDPOINT": "https://s3.amazonaws.com",
+        "S3_ACCESS_KEY": "your-s3-access-key",
+        "S3_SECRET_KEY": "your-s3-secret-key"
+      }
+    }
+  }
+}

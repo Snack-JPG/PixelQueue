@@ -1,0 +1,28 @@
+{
+  "name": "@pixelqueue/worker",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/worker.ts",
+    "dev:server": "tsx src/server.ts",
+    "dev:both": "concurrently \"tsx src/worker.ts\" \"tsx src/server.ts\"",
+    "start": "node dist/worker.js"
+  },
+  "dependencies": {
+    "@pixelqueue/shared": "workspace:*",
+    "aws-sdk": "^2.1500.0",
+    "bullmq": "^5.0.0",
+    "dotenv": "^17.2.1",
+    "express": "^4.18.0",
+    "ioredis": "^5.3.0",
+    "openai": "^4.67.0",
+    "sharp": "^0.33.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
